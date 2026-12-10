@@ -1,4 +1,4 @@
-Write your reflection here.
+Through this assignment, I learned how different visualization tools, such as Seaborn heatmaps, violin plots, Plotly charts, and Folium maps, can help identify patterns and communicate data more effectively. I also learned how to use latitude and longitude, spatial joins, and coordinate reference systems to analyze geographic data and evaluate potential business locations. One important lesson was realizing that the choropleth map showing members living in Clay does not necessarily mean they would shop at a new location there, because the data only shows their saved home locations and current shopping habits, not their future purchasing decisions. Moving forward, I want to improve my feature engineering and rule-based classification by testing changes against the validation set and using agreement scores and confusion results to make more accurate conclusions.
 
 See reflection.md for what makes a good reflection — be specific, use the
 terminology from this assignment (heatmap, violin plot, interactive chart, hover,
